@@ -4,6 +4,8 @@ AI product developer at DigiFab Media LLP. I build products end to end, usually 
 developer: the data model, the AI pipeline, the app and the deploy. Five of them are live right
 now
 
+Co-founder and Director of [Ramya Ventures Private Limited](https://ramyaventures.in), with Manas Bharadia
+
 Studying at IIM Mumbai (BS Digital Science and Business Management) and IIT Madras (BS Data
 Science). Based in Rewa, India
 
